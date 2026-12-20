@@ -5,5 +5,5 @@ body {
 .l-canvas {
     background-color: #000;
     display: block;
-    overflow-y: none;
+    overflow-y: hidden;
 }
